@@ -5,7 +5,7 @@ Op 8 december 2016 bleek dat de e-maillijsten niet waren gemigreerd. Dit hield o
 
 ## Verhaaltje
 
-Op 8 december rond 17:22 vroeg @sversteeg of de e-maillijsten nog werkten. Na een dump van `list_members weekend` bleek dat dit niet de juiste mensen waren. Om 17:30 was vastgesteld dat de synchronisatie van de mailinglists niet was overgezet. Om 17:41 bleek dat er nog 181 e-mails in de _queue_ stonden met als melding een `milter-reject`. Vermoeden was dat DKIM in de weg zat en dat werd snel bevestigd: concrexit draait vanaf een IP-adres dat niet in `TrustedHosts` van OpenDKIM stond.
+Op 8 december rond 17:22 vroeg @sversteeg of de e-maillijsten nog werkten. Na een dump van `list_members weekend` bleek dat dit niet de juiste mensen waren. Om 17:30 was vastgesteld dat de synchronisatie van de mailinglists niet was overgezet. Om 17:41 bleek dat er nog 181 e-mails in de _queue_ stonden met als melding een `milter-reject`. Vermoeden was dat DKIM in de weg zat <s>en dat werd snel bevestigd: concrexit draait vanaf een IP-adres dat niet in `TrustedHosts` van OpenDKIM stond</s> [achteraf gezien was het waarschijnlijk alleen de private key, zie verder].
 
 Om 17:56 zijn de e-maillijsten uit concrete5 gemigreerd naar concrexit.
 
