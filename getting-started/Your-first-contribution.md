@@ -34,7 +34,7 @@ Working on your own issue basically goes like this:
 
 ## Releases
 
-Once in a while (at the time of writing: each month) we deploy a new version of Concrexit. This is basically the task of the committee chair. The chair collects all issues he or she wants to include in the release, writes release notes and makes an announcement. And done!
+Once in a while (at the time of writing: each month) we deploy a new version of Concrexit. This is most likely coordinated by the committee's chair. He or she collects all issues that should be included in the release, creates a release branch and tag, writes release notes and makes an announcement. Nothing you should worry about yet :)
 
 # Setting up your environment
 
