@@ -70,4 +70,4 @@ Let's analyse this issue:
 - The field should only accept values from 39 until 47.
 - It can be empty.
 
-And now you're on your own. Solve this issue for us and learn the basic in-and-outs of concrexit.
+And now you're on your own. Solve this issue for us and learn the basic in-and-outs of concrexit. Although you can work on your own branch, please don't make a merge request on our repository, just ask a Technicie member to review your work ;)
