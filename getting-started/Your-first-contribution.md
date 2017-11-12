@@ -36,6 +36,15 @@ Working on your own issue basically goes like this:
 
 Once in a while (at the time of writing: each month) we deploy a new version of Concrexit. This is basically the task of the committee chair. The chair collects all issues he or she wants to include in the release, writes release notes and makes an announcement. And done!
 
+# Setting up your environment
+
+Before you can dive into the project you need to setup your development environment.
+We're assuming that you have installed Git and a version of Python. Which version you need depends on when you're reading this. Just check the 'Getting started' section in the [README](https://gitlab.science.ru.nl/thalia/concrexit/tree/master#getting-started) for more details.
+
+Once you have cloned the repository and installed all requirements you can open the project. At the time of writing there is an awesome [JetBrains discount for students](https://www.jetbrains.com/student/) that offers their products, including PyCharm, for free. But Sublime Text, VS Code or Atom would do too. And if you're not really into IDE's you could just use VIM :shrug:.
+
 # Your first issue
 
-Coming soon...
+Now that you have the environment ready you can start working on your first issue.
+Let's take a look at [our sample](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/sample-issue).
+
