@@ -10,6 +10,7 @@
 # Instructions
 
 - [Board change](https://gitlab.science.ru.nl/thalia/concrexit/wikis/instructions/Board-change)
+- [Release procedure](https://gitlab.science.ru.nl/thalia/concrexit/wikis/instructions/release-procedure)
 
 # Issue reports
 
