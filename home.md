@@ -5,7 +5,7 @@
 - [Git Cheatsheet](https://rogerdudler.github.io/git-guide/)
 - [Django Documentation](https://docs.djangoproject.com/en)
 - [Thalia website setup](https://gitlab.science.ru.nl/thalia/concrexit/tree/master#getting-started)
-- [Your first issue](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/Your-first-issue)
+- [Your first issue](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/your-first-contribution)
 
 # Instructions
 
