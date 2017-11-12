@@ -1,6 +1,6 @@
 Every year when the board changes a couple of things need to be modified.
 
-1. [Create a mailing list for the old board](#creating-a-mailinglist-for-the-old-board)
+1. [Create a mailing list for the old board](#creating-a-mailing-list-for-the-old-board)
 2. [Change the old board](#changing-the-old-board)
     - Change the mailing list
     - Remove permissions
