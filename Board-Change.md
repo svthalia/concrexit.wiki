@@ -1,4 +1,4 @@
-Every year when the board changes a couple of things need to be modified.
+Every year when the board changes a couple of things need to be modified. These instructions should give you enough information to make these changes.
 
 1. [Create a mailing list for the old board](#creating-a-mailing-list-for-the-old-board)
 2. [Change the old board](#changing-the-old-board)
