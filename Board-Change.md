@@ -1,14 +1,14 @@
 Every year when the board changes a couple of things need to be modified.
 
-1. Create a mailing list for the old board
-2. Change the old board
+1. [Create a mailing list for the old board](#create-a-mailinglist-for-the-old-board)
+2. [Change the old board](#changing-the-old-board)
     - Change the mailing list
     - Remove permissions
-3. Create a new board
+3. [Create a new board](#creating-the-new-board)
     - Select permissions
     - Set mailing list
     - Add members
-5. Change the 'bestuur'/'board' mailing list
+5. [Change the 'bestuur'/'board' mailing list](#changing-the-bestuurboard-mailing-list)
 
 ## Creating a mailing list for the old board
 
