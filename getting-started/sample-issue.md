@@ -1,4 +1,4 @@
-/label ~feature ~"priority: maybe some day"
+/label ~feature ~"priority: low"
 
 ### One-sentence description
 
