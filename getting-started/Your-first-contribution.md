@@ -45,6 +45,27 @@ Once you have cloned the repository and installed all requirements you can open 
 
 # Your first issue
 
-Now that you have the environment ready you can start working on your first issue.
-Let's take a look at [our sample](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/sample-issue).
+Now that you have the environment ready you can start working on your first issue:
 
+---
+
+~feature ~"priority: low"
+
+### One-sentence description
+
+Add shoe size to user profiles
+
+### Desired behaviour
+
+We would like to know the shoe size of our members so that we can reserve shoes at the bowling alley and skiing resort without asking for the same information each year.
+
+However, the sizes should be restricted to values between 39 and 47, since there are no smaller/larger shoes at those places. Since not everyone might have a size in this range the field can be empty.
+
+---
+
+Let's analyse this issue:
+- It's about users.
+- We need to add a field to the profile.
+- It's a field for the shoe size.
+- The field should only accept values from 39 until 47.
+- It can be empty.
