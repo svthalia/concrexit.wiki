@@ -20,6 +20,10 @@ There are three apps that form the foundation:
 - `activemembers`
   Holds the code to manage boards, committees and their permissions.
 
+## Localisation
+
+Concrexit is multilingual, since our association will(/has) switch(ed) to English as main communication language mid-2018 and supports Dutch and English. To make this easier we have added utilities that provide an easy way to create multilingual fields (i.e. a title in English and in Dutch). However, we use [Django's default tools](https://docs.djangoproject.com/en/dev/topics/i18n/) for most of the localisation.
+
 ## Issues
 
 To manage our work we're using GitLab's built-in issues system and some templates. This list contains the bugs, new features and changes that we are planning on doing some time. We can use tags to differentiate types of issues, some may have a higher priority than others for example. You can find our current issue list [here](https://gitlab.science.ru.nl/thalia/concrexit/issues).
