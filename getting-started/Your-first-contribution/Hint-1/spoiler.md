@@ -1,0 +1,1 @@
+It's [the `members` directory](https://gitlab.science.ru.nl/thalia/concrexit/tree/master/website/members)
