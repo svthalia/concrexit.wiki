@@ -2,7 +2,7 @@
 
 Welcome! This guide is your first step into the world that we call 'concrexit'.
 'concrexit?', yup. It's the name we gave the system that _is_ Thalia's website.
-In July of 2015 we moved from the archaic Thalia-system to a [Concrete5](https://concrete5.org)-based website where a lot of work had been put into. However, roughly one year later we were discussing our reluctance to maintaining the system that we had build. We had developed an aversion against Concrete5, its community and the horrible documentation (never mention its maintainer, Andrew Embler). The CMS was never meant to do the job we wanted it to do.
+In July of 2015 we moved from the archaic Thalia-system to a [Concrete5](https://concrete5.org)-based website where a lot of work had been put into. However, roughly one year later we were discussing our reluctance to maintaining the system that we had build. We had developed an aversion against Concrete5, its community and the horrible documentation (never mention it's maintainer, Andrew Embler). The CMS was never meant to do the job we wanted it to do.
 Thus we initiated `Project #concrexit` ([Brexit](https://wikipedia.org/wiki/Brexit) was in the news at that time) to make things 'makkelijk en leuk' (easy and fun) again. The name eventually sticked.
 
 Now let's go back to the present. What's 'concrexit' exactly?
