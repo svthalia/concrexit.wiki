@@ -61,6 +61,8 @@ We would like to know the shoe size of our members so that we can reserve shoes 
 
 However, the sizes should be restricted to values between 39 and 47, since there are no smaller/larger shoes at those places. Since not everyone might have a size in this range the field can be empty.
 
+We want to edit the field on the member edit page in the admin.
+
 ---
 
 Let's analyse this issue:
@@ -69,6 +71,7 @@ Let's analyse this issue:
 - It's a field for the shoe size.
 - The field should only accept values from 39 until 47.
 - It can be empty.
+- It should be editable on the admin member edit page.
 
 And now you're on your own. Solve this issue for us and learn the basic in-and-outs of concrexit. Although you can work on your own branch, please don't make a merge request on our repository, just ask a Technicie member to review your work ;)
 
