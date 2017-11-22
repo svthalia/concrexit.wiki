@@ -9,6 +9,17 @@
 
 # Hint 4: Limiting the possible values
 
+This hint is about the fourth bullet in the analysis:
+- It's about users.
+- We need to add a field to the profile.
+- It's a field for the shoe size.
+- The field should only accept values from 39 until 47.
+- It can be empty.
+- It should be editable on the admin member edit page.
+
+*The field should only accept values from 39 until 47*. What does this mean?
+We should validate that the entered integer is in the inclusive range 39-47.
+
 To implement validation for the `shoe_size` field we can use [validators](https://docs.djangoproject.com/en/dev/ref/validators/). Take a look at the documentation, you should be able to find a way to limit the value to a maximum and a minimum.
 
 You can find a spoiler [here](./Hint-4/spoiler).
