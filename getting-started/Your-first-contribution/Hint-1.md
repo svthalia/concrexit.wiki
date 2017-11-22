@@ -14,6 +14,7 @@ Remember our analysis after we determined the issue? Let's take a look again:
 - It's a field for the shoe size.
 - The field should only accept values from 39 until 47.
 - It can be empty.
+- It should be editable on the admin member edit page.
 
 We're focusing on the first bullet: *It's about users*. As noted in the overview we have several [important apps](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/your-first-contribution#important-apps):
 - `thaliawebsite`
