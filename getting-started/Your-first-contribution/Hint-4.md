@@ -2,8 +2,10 @@
 
 1. [Hint 1](./Hint-1)
 2. [Hint 2](./Hint-2)
-2. [Hint 3](./Hint-3)
-3. **Hint 4** (you're here)
+3. [Hint 3](./Hint-3)
+4. **Hint 4** (you're here)
+5. [Hint 5](./Hint-5)
+6. [Hint 6](./Hint-6)
 
 # Hint 4: Limiting the possible values
 
