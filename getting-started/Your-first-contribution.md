@@ -6,7 +6,7 @@ In July of 2015 we moved from the archaic Thalia-system to a [Concrete5](https:/
 Thus we initiated `Project #concrexit` ([Brexit](https://wikipedia.org/wiki/Brexit) was in the news at that time) to make things 'makkelijk en leuk' (easy and fun) again. The name eventually sticked.
 
 Now let's go back to the present. What's 'concrexit' exactly?
-We based our system on the [Django framework](https://www.djangoproject.com/), which means that everything is written in Python, specifically Python 3.5. This choice was made because Python is easy to learn and maintain.
+We based our system on the [Django framework](https://www.djangoproject.com/), which means that everything is written in Python, specifically Python 3. This choice was made because Python is easy to learn and maintain.
 
 ## Important apps
 
