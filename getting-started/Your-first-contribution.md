@@ -82,3 +82,7 @@ And now you're on your own. Solve this issue for us and learn the basic in-and-o
 ## Help I don't know what to do!
 
 We're not horrible people and you're welcome to ask every question you want. However, we prepared hints that you can use if you're stuck. You can find the first one [here](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/Your-first-contribution/hint-1).
+
+## Implementation
+
+Interested in the final implementation of this issue? Take a look at https://gitlab.science.ru.nl/thalia/concrexit/commit/697c7695de02639e438a7e2942866d1ce53ea652.
