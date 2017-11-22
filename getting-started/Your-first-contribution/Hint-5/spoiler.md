@@ -33,7 +33,7 @@ class Profile(models.Model):
 ```
 
 Now that the field is done we should generate and execute a new migration:
-1. `cd` to the `website/members` directory.
+1. `cd` into the `website/members` directory.
 2. Use `../manage.py makemigrations`.
 3. This creates a new migration in the `migrations` folder.
 4. Update your local database by running `../manage.py migrate`.
