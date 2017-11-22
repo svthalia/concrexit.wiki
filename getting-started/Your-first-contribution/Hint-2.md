@@ -3,6 +3,9 @@
 1. [Hint 1](./Hint-1)
 2. **Hint 2** (you're here)
 3. [Hint 3](./Hint-3)
+4. [Hint 4](./Hint-4)
+5. [Hint 5](./Hint-5)
+6. [Hint 6](./Hint-6)
 
 # Hint 2: Adding a model field
 
