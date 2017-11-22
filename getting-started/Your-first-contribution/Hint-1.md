@@ -25,4 +25,4 @@ We're focusing on the first bullet: *It's about users*. As noted in the overview
 
 Now you should be able to find the right folder. It's basically in the list above ;)
 
-Still don't have a clue? Ask someone for help!
+Still don't have a clue? [Here's a spoiler](spoiler).
