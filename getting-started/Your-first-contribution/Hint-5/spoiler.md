@@ -36,6 +36,7 @@ Now that the field is done we should generate and execute a new migration:
 1. Open a terminal.
 2. Execute `cd website/members`.
 3. Use `../manage.py makemigrations`.
-4. Do `../manage.py migrate`.
+4. This creates a new migration in the `migrations` folder.
+5. Update your local database by running `../manage.py migrate`.
 
 
