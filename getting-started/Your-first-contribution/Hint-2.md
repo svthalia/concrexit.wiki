@@ -1,4 +1,4 @@
-## [Click here to go back to the issue overview](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/Your-first-contribution)
+## [Click here to go back to the issue](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/Your-first-contribution#your-first-issue)
 
 1. [Hint 1](./Hint-1)
 2. **Hint 2** (you're here)
