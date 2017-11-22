@@ -1,12 +1,12 @@
 Find the [`Profile` model](https://gitlab.science.ru.nl/thalia/concrexit/blob/master/website/members/models.py) (it lives in `concrexit/website/members/models.py`) and add an `IntegerField`. It should closely resemble this piece of code:
 
 ```
-    .......
+.......
 
 class Profile(models.Model):
     """This class holds extra information about a member"""
 
-    .......
+.......
 
     # ---- Personal information ------
 
@@ -20,5 +20,5 @@ class Profile(models.Model):
 
     new_field = models.IntegerField()
     
-    .......
+.......
 ```
