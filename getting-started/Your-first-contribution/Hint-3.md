@@ -3,6 +3,9 @@
 1. [Hint 1](./Hint-1)
 2. [Hint 2](./Hint-2)
 3. **Hint 3** (you're here)
+4. [Hint 4](./Hint-4)
+5. [Hint 5](./Hint-5)
+6. [Hint 6](./Hint-6)
 
 # Hint 3: Naming your field
 
