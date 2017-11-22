@@ -31,5 +31,6 @@ Now, since concrexit is multilingual we need to generate the new translations. M
 2. `../manage.py makemessages --locale nl`
 3. This creates or updates `locale/nl/LC_MESSAGES/django.po`
 4. Start poedit (for example) by calling `poedit locale/nl/LC_MESSAGES/django.po`
+5. Add the Dutch translation for `Shoe size`.
 5. `../manage.py compilemessages` (this should happen automatically when saving the file in poedit)
 6. Commit both the `.po` and `.mo` file to the repository
