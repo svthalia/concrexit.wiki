@@ -71,3 +71,7 @@ Let's analyse this issue:
 - It can be empty.
 
 And now you're on your own. Solve this issue for us and learn the basic in-and-outs of concrexit. Although you can work on your own branch, please don't make a merge request on our repository, just ask a Technicie member to review your work ;)
+
+## Help I don't know what to do!
+
+We're not horrible people and you're welcome to ask every question you want. However, you should be able to solve most of it using a couple of hints. You can find the first one [here](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/Your-first-contribution/hint-1).
