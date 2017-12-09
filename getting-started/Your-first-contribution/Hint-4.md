@@ -6,6 +6,7 @@
 4. **Hint 4** (you're here)
 5. [Hint 5](./Hint-5)
 6. [Hint 6](./Hint-6)
+7. [Hint 7](./Hint-7)
 
 # Hint 4: Limiting the possible values
 
@@ -16,6 +17,7 @@ This hint is about the fourth bullet in the analysis:
 - The field should only accept values from 39 until 47.
 - It can be empty.
 - It should be editable on the admin member edit page.
+- It should be visible on the public user profiles.
 
 *The field should only accept values from 39 until 47*. What this means is that we should validate that the entered integer is in the inclusive range 39-47.
 
