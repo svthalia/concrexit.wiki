@@ -15,6 +15,7 @@
 - The field should only accept values from 39 until 47.
 - It can be empty.
 - It should be editable on the admin member edit page.
+- It should be visible on the public user profiles.
 
 If you've opened any of the previous hints you might have noticed that we've been looking at the analysis we did before. So we're doing this once again with the last bullet: *It should be editable on the admin member edit page*.
 
