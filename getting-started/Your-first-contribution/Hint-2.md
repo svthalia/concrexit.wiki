@@ -6,6 +6,7 @@
 4. [Hint 4](./Hint-4)
 5. [Hint 5](./Hint-5)
 6. [Hint 6](./Hint-6)
+7. [Hint 7](./Hint-7)
 
 # Hint 2: Adding a model field
 
@@ -16,6 +17,7 @@ Let's take a look at the analysis again:
 - The field should only accept values from 39 until 47.
 - It can be empty.
 - It should be editable on the admin member edit page.
+- It should be visible on the public user profiles.
 
 This hint is about the second bullet: *We need to add a field to the profile*.
 
