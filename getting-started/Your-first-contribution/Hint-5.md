@@ -16,6 +16,7 @@ Here's the analysis again:
 - The field should only accept values from 39 until 47.
 - It can be empty.
 - It should be editable on the admin member edit page.
+- It should be visible on the public user profiles.
 
 We have another bullet, the 5th, that says something about the field: *It can be empty*. This one should be quite easy, check the possible [field options](https://docs.djangoproject.com/en/1.11/ref/models/fields/#field-options) and don't scroll once you've opened that link..
 
