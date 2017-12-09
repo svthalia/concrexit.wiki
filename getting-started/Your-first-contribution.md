@@ -86,4 +86,4 @@ We're not horrible people and you're welcome to ask every question you want. How
 
 ## Implementation
 
-Interested in the final implementation of this issue? Take a look at https://gitlab.science.ru.nl/thalia/concrexit/tree/first-contribution-implementation.
+Interested in the final implementation of this issue? Take a look at [this branch](https://gitlab.science.ru.nl/thalia/concrexit/tree/first-contribution-implementation).
