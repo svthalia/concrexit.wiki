@@ -6,6 +6,7 @@
 4. [Hint 4](./Hint-4)
 5. [Hint 5](./Hint-5)
 6. **Hint 6** (you're here)
+7. [Hint 7](./Hint-7)
 
 # Hint 6: Adding the field to the admin
 
