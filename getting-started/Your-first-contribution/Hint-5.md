@@ -6,6 +6,7 @@
 4. [Hint 4](./Hint-4)
 5. **Hint 5** (you're here)
 6. [Hint 6](./Hint-6)
+7. [Hint 7](./Hint-7)
 
 # Hint 5: Allowing the field to be empty
 
