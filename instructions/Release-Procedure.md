@@ -1,7 +1,6 @@
 # This guide is not yet finished!
 
-This guide was empty so I decided to do a small write up of how I released version 1.12 of the website.
-When the Ansible configuration is done, this should not be necessary anymore.
+This guide was empty so I decided to do a small write up of how the I released version 1.12 of the website.
 
 Before you start the release procedure, make sure you are on the right release branch and you are up to date!
 
