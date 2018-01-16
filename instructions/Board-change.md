@@ -45,7 +45,7 @@ Every year when the board changes a couple of things need to be modified. These 
 
 ## Change the board permissions
 
-*If you're a board member and you want to do this, then make sure that you're changing your own profile _LAST_.*
+**If you're a board member and you want to do this, then make sure that you're changing your own profile _LAST_.**
 
 1. Open the administration panel and open all users of the new board.
 2. Add the 'Board permissions' group to the 'Chosen groups'.
