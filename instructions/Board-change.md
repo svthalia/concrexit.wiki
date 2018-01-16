@@ -3,12 +3,11 @@ Every year when the board changes a couple of things need to be modified. These 
 1. [Create a mailing list for the old board](#creating-a-mailing-list-for-the-old-board)
 2. [Change the old board](#changing-the-old-board)
     - Change the mailing list
-    - Remove permissions
 3. [Create a new board](#creating-the-new-board)
-    - Select permissions
     - Set mailing list
     - Add members
 5. [Change the 'bestuur'/'board' mailing list](#changing-the-bestuurboard-mailing-list)
+6. [Change the board permissions](#change-the-board-permissions)
 
 ## Creating a mailing list for the old board
 
@@ -23,21 +22,18 @@ Every year when the board changes a couple of things need to be modified. These 
 
 1. Open the administration panel and select the old board.
 2. Change the mailing list to the list you just created.
-3. Write down all the permissions the old board currently has.
-4. Revoke all permissions.
-5. Save.
+3. Save.
 
 ## Creating the new board
 
 1. Open the administration panel and add a new board.
 2. Enter the name 'Bestuur 20xx-20yy'/'Board 20xx-20yy' (nl/en).
 3. Write a short description about the new board. If you don't have a description enter something like 'This board has not written a description yet'.
-4. Grant the permissions you wrote down in the previous step.
-5. Select the 'bestuur'/'board' mailing list as contact address.
-6. Enter the right years in the `Founded in` and `Existed until` field. For example `01-09-2017` and `31-08-2018`.
-7. Add all board members using the membership form.
+4. Select the 'bestuur'/'board' mailing list as contact address.
+5. Enter the right years in the `Founded in` and `Existed until` field. For example `01-09-2017` and `31-08-2018`.
+6. Add all board members using the membership form.
   - Make sure the 'Member since' value is equal to the `Founded in` field.
-8. Save.
+7. Save.
 
 ## Changing the 'bestuur'/'board' mailing list
 
@@ -47,3 +43,11 @@ Every year when the board changes a couple of things need to be modified. These 
 4. Change the yearly board archive email address in the 'verbatim addresses' section.
 5. Save.
 
+## Change the board permissions
+
+*If you're a board member and you want to do this, then make sure that you're changing your own profile _LAST_.*
+
+1. Open the administration panel and open all users of the new board.
+2. Add the 'Board permissions' group to the 'Chosen groups'.
+3. Open the administration panel and open all users of the old board.
+4. Remove the 'Board permissions' group from the 'Chosen groups'.
