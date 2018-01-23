@@ -1,21 +1,32 @@
-# This guide is not yet finished!
+Releasing concrexit is quite easy if you follow the right steps. You should be careful, releasing a broken version is not something we want. It happened, that's why we have this guide.
 
-This guide was empty so I decided to do a small write up of how the I released version 1.12 of the website.
+### Creating a milestone
 
-Before you start the release procedure, make sure you are on the right release branch and you are up to date!
+We start by creating a [milestone](https://gitlab.science.ru.nl/thalia/concrexit/milestones) with your release version as name. It's actually best to do this after the last release. Now that you have a milestone you can start adding issues and merge requests to it. Add the appropriate tags (especially ~feature, ~bug and ~"technical change") to the merge requests so that you can easily generate a changelog later.
 
-The first thing that needs to be done is the docker image of the newer version needs to be built. 
-This can be done with the following command:  
-`docker build -t registry.gitlab.com/thaliawww/concrexit:1.12 .`
+### Creating a release branch
 
-This will build the docker image of the current directory name it `registry.gitlab.com/thaliawww/concrexit` and tag it with `1.12`.
+After all merge requests are merged into the `master` branch you can create a new branch. Name it `release/<version>` and push it to the server.
 
-After that you should login to the registry:  
-`docker login --username thaliawww registry.gitlab.com`
+### Generating a changelog
 
-This will prompt you for a password. Please ask a serverconfig member for the password.
+Use the code from [this snippet](https://gitlab.science.ru.nl/thalia/concrexit/snippets/103) to generate a changelog based on the merge requests and tags added to them. Change the milestone description to the changelog.
 
-When your login succeeds you can push the image:  
-`docker push registry.gitlab.com/thaliawww/concrexit:1.12`
+### Testing
 
-At this point you will need to ask someone with root permissions to release it on the server.
+Since we don't want the release to break the website you need to test every merge request for bugs. You can do this locally, but it would be wise to create a docker build and deploy it to `beta.thalia.nu` to test the migrations. Use the milestone to check every merge request.
+
+>**The remaining steps can be done by executing `release.sh`.**
+
+### Tagging
+
+The release can be tagged once you've checked everything and you are sure the release will be a success. Before you do this replace the checkboxes in the changelog by a regular list. Checkout the release branch and run `git tag -a v<version>`.
+
+### Releasing
+
+1. Open a terminal.
+2. Change your working directory to the repository root.
+3. Checkout the release branch.
+4. Build a new docker container with the version as tag: `docker build -t "registry.gitlab.com/thaliawww/concrexit:<version>"`.
+5. `docker push "registry.gitlab.com/thaliawww/concrexit:<version>"`.
+6. Ask someone with server permissions to deploy the docker on the server.
