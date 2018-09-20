@@ -24,6 +24,8 @@ The release can be tagged once you've checked everything and you are sure the re
 
 ### Releasing
 
+*This step is usually done by the CI.*
+
 1. Open a terminal.
 2. Change your working directory to the repository root.
 3. Checkout the release branch.
