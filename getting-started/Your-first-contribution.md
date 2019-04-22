@@ -20,9 +20,9 @@ There are three apps that form the foundation:
 - `activemembers`
   Holds the code to manage boards, committees and their permissions.
 
-## Localisation
+## Internationalisation
 
-Concrexit is multilingual, since our association will(/has) switch(ed) to English as main communication language mid-2018 and supports Dutch and English. To make this easier we have added utilities that provide an easy way to create multilingual fields (i.e. a title in English and in Dutch). However, we use [Django's default tools](https://docs.djangoproject.com/en/dev/topics/i18n/) for most of the localisation.
+Concrexit is multilingual, since our association will(/has) switch(ed) to English as main communication language mid-2018 and supports Dutch and English. To make this easier we have added utilities that provide an easy way to create multilingual fields (i.e. a title in English and in Dutch). However, we use [Django's default tools](https://docs.djangoproject.com/en/dev/topics/i18n/) for most of the internationalisation.
 
 ## Issues
 
