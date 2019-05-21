@@ -1,7 +1,6 @@
 Every year when the board changes a couple of things need to be modified. These instructions should give you enough information to make these changes.
 
-1. [Create a mailing list for the old board](#creating-a-mailing-list-for-the-old-board)
-2. [Change the old board](#changing-the-old-board)
+1. [Change the old board](#changing-the-old-board)
     - Change the mailing list
 3. [Create a new board](#creating-the-new-board)
     - Set mailing list
@@ -9,19 +8,10 @@ Every year when the board changes a couple of things need to be modified. These 
 5. [Change the 'bestuur'/'board' mailing list](#changing-the-bestuurboard-mailing-list)
 6. [Change the board permissions](#change-the-board-permissions)
 
-## Creating a mailing list for the old board
-
-1. Open the administration panel and add a new board.
-2. Enter a logical name, for example 'board1718' if it's for the board of '2017-2018'.
-3. Add an alternative name, this time in Dutch. So for example 'bestuur1718'.
-4. _Uncheck_ the `moderated` and `archived` checkboxes.
-5. Select the board you're creating the mailing list for in the `Committees` field.
-6. Save.
-
 ## Changing the old board
 
 1. Open the administration panel and select the old board.
-2. Change the mailing list to the list you just created.
+2. Add the board<xx><yy>@thalia to the contact email field and remove the mailing list.
 3. Save.
 
 ## Creating the new board
@@ -38,8 +28,8 @@ Every year when the board changes a couple of things need to be modified. These 
 ## Changing the 'bestuur'/'board' mailing list
 
 1. Open the administration panel and select the 'bestuur'/'board' mailing list.
-2. Unselect the old board in the `Committees` field.
-3. Select the new board in the `Committees` field.
+2. Unselect the old board in the `Member Groups` field.
+3. Select the new board in the `Member Groups` field.
 4. Change the yearly board archive email address in the 'verbatim addresses' section.
 5. Save.
 
