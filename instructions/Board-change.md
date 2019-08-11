@@ -11,10 +11,10 @@ Every year when the board changes a couple of things need to be modified. These 
 ## Changing the old board
 
 1. Open the administration panel and select the old board.
-2. Add the board<xx><yy>@thalia to the contact email field and remove the mailing list.
+2. Add `board<xx><yy>@thalia.nu` to the contact email field and remove the mailing list.
 3. Save.
 
-## Creating the new board
+## Creating the new board (if not done yet)
 
 1. Open the administration panel and add a new board.
 2. Enter the name 'Bestuur 20xx-20yy'/'Board 20xx-20yy' (nl/en).
