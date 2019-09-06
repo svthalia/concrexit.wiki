@@ -14,21 +14,10 @@ Use the code from [this snippet](https://gitlab.science.ru.nl/thalia/concrexit/s
 
 ### Testing
 
-Since we don't want the release to break the website you need to test every merge request for bugs. You can do this locally, but it would be wise to create a docker build and deploy it to `beta.thalia.nu` to test the migrations. Use the milestone to check every merge request.
-
->**The remaining steps can be done by executing `release.sh`.**
+Since we don't want the release to break the website you need to test every merge request for bugs. You can do this locally, but it would be wise to create a docker build and deploy it to `staging.thalia.nu` to test the migrations. Use the milestone to check every merge request. There are docker builds of each commit that are built by the CI so you don't have to do this yourself.
 
 ### Tagging
 
-The release can be tagged once you've checked everything and you are sure the release will be a success. Before you do this replace the checkboxes in the changelog by a regular list. Checkout the release branch and run `git tag -a v<version>`.
+The release can be tagged once you've checked everything and you are sure the release will be a success. Before you do this replace the checkboxes in the changelog by a regular list. Checkout the release branch and run `git tag -a v<version>` or use https://gitlab.science.ru.nl/thalia/concrexit/-/tags/new.
 
-### Releasing
-
-*This step is usually done by the CI.*
-
-1. Open a terminal.
-2. Change your working directory to the repository root.
-3. Checkout the release branch.
-4. Build a new docker container with the version as tag: `docker build -t "registry.gitlab.com/thaliawww/concrexit:<version>"`.
-5. `docker push "registry.gitlab.com/thaliawww/concrexit:<version>"`.
-6. Ask someone with server permissions to deploy the docker on the server.
+After tagging you have to wait for the docker production build to succeed, when it is done it can be deployed by someone with server access.
