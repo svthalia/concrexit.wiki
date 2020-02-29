@@ -5,13 +5,16 @@
 - [Git Cheatsheet](https://rogerdudler.github.io/git-guide/)
 - [Django Documentation](https://docs.djangoproject.com/en)
 - [Thalia website setup](https://gitlab.science.ru.nl/thalia/concrexit/tree/master#getting-started)
-- [Your first contribution](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/your-first-contribution)
+- [Your first contribution](getting-started/your-first-contribution)
 
 # Instructions
 
-- [Board change](https://gitlab.science.ru.nl/thalia/concrexit/wikis/instructions/Board-change)
-- [Release procedure](https://gitlab.science.ru.nl/thalia/concrexit/wikis/instructions/release-procedure)
+- [Board change](instructions/Board-change)
+- [Release procedure](instructions/release-procedure)
+
+# Documentation
+- [Docker Images](Concrexit-Docker-Images)
 
 # Issue reports
 
-* [Postmortem storing in e-maillijsten](https://gitlab.science.ru.nl/thalia/concrexit/wikis/2016-12-09-postmortem-e-maillijsten)
+* [Postmortem storing in e-maillijsten](2016-12-09-postmortem-e-maillijsten)
