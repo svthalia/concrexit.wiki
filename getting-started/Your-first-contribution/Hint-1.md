@@ -1,4 +1,4 @@
-## [Click here to go back to the issue](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/Your-first-contribution#your-first-issue)
+## [Click here to go back to the issue](Your-first-contribution#your-first-issue)
 
 1. **Hint 1** (you're here)
 2. [Hint 2](./Hint-2)
@@ -21,7 +21,7 @@ Remember our analysis after we determined the issue? Let's take a look again:
 - It should be editable on the admin member edit page.
 - It should be visible on the public user profiles.
 
-We're focusing on the first bullet: *It's about users*. As noted in the overview we have several [important apps](https://gitlab.science.ru.nl/thalia/concrexit/wikis/getting-started/your-first-contribution#important-apps):
+We're focusing on the first bullet: *It's about users*. As noted in the overview we have several [important apps](your-first-contribution#important-apps):
 - `thaliawebsite`
     This is the entry point of the system, it holds everything together.
 - `members`
