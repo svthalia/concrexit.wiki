@@ -53,7 +53,7 @@ Now that you have the environment ready you can start working on your first issu
 
 ---
 
-~feature ~"priority: low"
+Labels: feature, priority: low
 
 ### One-sentence description
 
