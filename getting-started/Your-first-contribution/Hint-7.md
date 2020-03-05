@@ -21,4 +21,4 @@ This is the last time we'll look at the analysis:
 
 The 7th and last bullet is about public user profiles. So find the profile templates and edit it to show the shoe size if it's available. The template should help you to do this right, but if you want you can always check [the documentation](https://docs.djangoproject.com/en/1.11/topics/templates/) :).
 
-You can find a spoiler [here](./Hint-7/spoiler).
+You can find a spoiler [here](./Hint-7-spoiler).
