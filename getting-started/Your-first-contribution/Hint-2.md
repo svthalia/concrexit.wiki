@@ -25,4 +25,4 @@ It's important that you know that the profile is a *model*. Don't know what thos
 
 Now that you know what a model is, you should also know what a field is. Note that there are multiple [types of fields](https://docs.djangoproject.com/en/dev/topics/db/models/#field-types). Select the right one and add it to the right model.
 
-You can find a spoiler [here](./Hint-2/spoiler).
+You can find a spoiler [here](./Hint-2-spoiler).
