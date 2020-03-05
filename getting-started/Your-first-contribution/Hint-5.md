@@ -23,4 +23,4 @@ We have another bullet, the 5th, that says something about the field: *It can be
 
 Now since this is the last bullet that says something about the requirements for the field you probably want to take a look at [migrations](https://docs.djangoproject.com/en/dev/topics/migrations/).
 
-You can find a spoiler [here](./Hint-5/spoiler).
+You can find a spoiler [here](./Hint-5-spoiler).
