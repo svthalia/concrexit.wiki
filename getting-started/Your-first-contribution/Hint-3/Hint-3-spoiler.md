@@ -1,4 +1,4 @@
-First go back to the [`Profile` model](https://gitlab.science.ru.nl/thalia/concrexit/blob/master/website/members/models.py) and change the attribute field from `new_field` to `shoe_size` and add `_('Shoe size')` as `verbose_name`. Your code should now look like this:
+First go back to the [`Profile` model](https://github.com/thaliawww/concrexit/blob/master/website/members/models.py) and change the attribute field from `new_field` to `shoe_size` and add `_('Shoe size')` as `verbose_name`. Your code should now look like this:
 
 ```
 .......

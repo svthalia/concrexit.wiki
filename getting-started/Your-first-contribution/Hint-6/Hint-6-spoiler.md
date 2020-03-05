@@ -1,4 +1,4 @@
-So you couldn't find the right file? It's quite logical actually, [it's called `admin.py` and it's located in the `website/members` directory](https://gitlab.science.ru.nl/thalia/concrexit/blob/master/website/members/admin.py).
+So you couldn't find the right file? It's quite logical actually, [it's called `admin.py` and it's located in the `website/members` directory](https://github.com/thaliawww/concrexit/blob/master/website/members/admin.py).
 
 Once you've opened it you should find something like this:
 ```

@@ -1,4 +1,4 @@
-We're still editing the [`Profile` model](https://gitlab.science.ru.nl/thalia/concrexit/blob/master/website/members/models.py). Go to your `shoe_size` field and add the following options:
+We're still editing the [`Profile` model](https://github.com/thaliawww/concrexit/blob/master/website/members/models.py). Go to your `shoe_size` field and add the following options:
 - `null=True`
 - `blank=True`
 

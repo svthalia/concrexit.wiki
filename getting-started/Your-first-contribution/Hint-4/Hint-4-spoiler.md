@@ -1,4 +1,4 @@
-Once again go back to the [`Profile` model](https://gitlab.science.ru.nl/thalia/concrexit/blob/master/website/members/models.py). Find your `shoe_size` field and add a new option  `validators=[MinValueValidator(39), MaxValueValidator(47)]` to the field.
+Once again go back to the [`Profile` model](https://github.com/thaliawww/concrexit/blob/master/website/members/models.py). Find your `shoe_size` field and add a new option  `validators=[MinValueValidator(39), MaxValueValidator(47)]` to the field.
 
 ```
 .......
