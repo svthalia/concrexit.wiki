@@ -23,4 +23,4 @@ This hint is about the fourth bullet in the analysis:
 
 To implement validation for the `shoe_size` field we can use [validators](https://docs.djangoproject.com/en/dev/ref/validators/). Take a look at the documentation, you should be able to find a way to limit the value to a maximum and a minimum.
 
-You can find a spoiler [here](./Hint-4/spoiler).
+You can find a spoiler [here](./Hint-4-spoiler).
