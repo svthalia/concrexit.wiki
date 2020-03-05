@@ -5,12 +5,12 @@
 - [Git Cheatsheet](https://rogerdudler.github.io/git-guide/)
 - [Django Documentation](https://docs.djangoproject.com/en)
 - [Thalia website setup](https://gitlab.science.ru.nl/thalia/concrexit/tree/master#getting-started)
-- [Your first contribution](getting-started/your-first-contribution)
+- [Your first contribution](your-first-contribution)
 
 # Instructions
 
-- [Board change](instructions/Board-change)
-- [Release procedure](instructions/release-procedure)
+- [Board change](board-change)
+- [Release procedure](release-procedure)
 
 # Documentation
 - [Docker Images](Concrexit-Docker-Images)
