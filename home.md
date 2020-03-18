@@ -14,6 +14,7 @@
 
 # Documentation
 - [Docker Images](Concrexit-Docker-Images)
+- [Renovate](Renovate)
 
 # Issue reports
 
