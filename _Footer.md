@@ -1,0 +1,1 @@
+![](https://thalia.nu/static/img/logo-en.svg)
