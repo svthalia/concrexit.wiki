@@ -1,1 +1,1 @@
-![](https://thalia.nu/static/img/logo-en.svg)
+![](https://raw.githubusercontent.com/svthalia/concrexit/master/website/thaliawebsite/static/img/logo-en.svg)
