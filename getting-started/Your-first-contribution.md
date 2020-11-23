@@ -22,7 +22,7 @@ There are three apps that form the foundation:
 
 ## Internationalisation
 
-Concrexit is multilingual, since our association will(/has) switch(ed) to English as main communication language mid-2018 and supports Dutch and English. To make this easier we have added utilities that provide an easy way to create multilingual fields (i.e. a title in English and in Dutch). However, we use [Django's default tools](https://docs.djangoproject.com/en/dev/topics/i18n/) for most of the internationalisation.
+Concrexit was multilingual. To make sure that we keep the possibility to translate things we still like to add the translation using [Django's default tools](https://docs.djangoproject.com/en/dev/topics/i18n/) for most of the internationalisation.
 
 ## Issues
 
