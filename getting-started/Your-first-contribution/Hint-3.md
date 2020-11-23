@@ -21,6 +21,6 @@ Once again we go back to the analysis.
 
 This hint is about the third bullet (surprise): *It's a field for the shoe size*.
 
-In the previous step you should have added an `IntegerField` to the `Profile` model. However, if you followed the hint, you haven't given it a name yet. Give the field a sensible attribute name and take a look at the documentation about adding a [verbose name](https://docs.djangoproject.com/en/dev/ref/models/fields/#verbose-name). Don't forget that concrexit is multilingual, so you might need the [documentation for translations](https://docs.djangoproject.com/en/dev/topics/i18n/translation/) as well.
+In the previous step you should have added an `IntegerField` to the `Profile` model. However, if you followed the hint, you haven't given it a name yet. Give the field a sensible attribute name and take a look at the documentation about adding a [verbose name](https://docs.djangoproject.com/en/dev/ref/models/fields/#verbose-name).
 
 You can find a spoiler [here](./Hint-3-spoiler).
