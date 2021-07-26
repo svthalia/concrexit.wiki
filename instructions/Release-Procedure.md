@@ -1,8 +1,10 @@
 Releasing concrexit is quite easy if you follow the right steps. You should be careful, releasing a broken version is not something we want. It happened, that's why we have this guide.
 
-### Creating a milestone
+### Creating a project board for the release
 
-We start by creating a [milestone](https://gitlab.science.ru.nl/thalia/concrexit/milestones) with your release version as name. It's actually best to do this after the last release. Now that you have a milestone you can start adding issues and merge requests to it. Add the appropriate tags (especially ~feature, ~bug and ~"technical change") to the merge requests so that you can easily generate a changelog later.
+We start by creating a [project board](https://github.com/svthalia/concrexit/projects) with your release version as name. We use it to keep track of what has been added, what is about to be added, and whether everything has been tested before it's released. 
+
+It's actually best to do this after the last release. Now that you have a project board, you can start adding issues and merge requests to it. Add the appropriate tags (especially ~feature, ~bug and ~"technical change") to the merge requests so that you can easily generate a changelog later.
 
 ### Update the version number
 
