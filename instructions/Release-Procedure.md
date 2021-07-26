@@ -4,20 +4,24 @@ Releasing concrexit is quite easy if you follow the right steps. You should be c
 
 We start by creating a [milestone](https://gitlab.science.ru.nl/thalia/concrexit/milestones) with your release version as name. It's actually best to do this after the last release. Now that you have a milestone you can start adding issues and merge requests to it. Add the appropriate tags (especially ~feature, ~bug and ~"technical change") to the merge requests so that you can easily generate a changelog later.
 
+### Update the version number
+
+In the pyproject.toml file you should update the version number to the new version and commit it.
+
 ### Creating a release branch
 
 After all merge requests are merged into the `master` branch you can create a new branch. Name it `release/<version>` and push it to the server.
 
-### Generating a changelog
+### Create a git tag
 
-Use the code from [this snippet](https://gitlab.science.ru.nl/thalia/concrexit/snippets/103) to generate a changelog based on the merge requests and tags added to them. Change the milestone description to the changelog.
+Our release notes are automatically created by [release drafter](https://github.com/svthalia/concrexit/blob/master/.github/workflows/release-drafter.yaml), but you will need to create the git tag manually from your own computer. This is because GitHub Actions don't run when tags are created on the website. You can create the git tag with `git tag v<version>`, and then you can push it with `git push origin v<version>`. 
+
+You can now [undraft the release](https://github.com/svthalia/concrexit/releases/), which should already use the correct tag you just pushed.
 
 ### Testing
 
-Since we don't want the release to break the website you need to test every merge request for bugs. You can do this locally, but it would be wise to create a docker build and deploy it to `staging.thalia.nu` to test the migrations. Use the milestone to check every merge request. There are docker builds of each commit that are built by the CI so you don't have to do this yourself.
+The latest master is always deployed to staging.thalia.nu [by GitHub Actions](https://github.com/svthalia/concrexit/blob/b5080057d2e42a1c0a9ee39f9afe5a88d429ec55/.github/workflows/nix.yaml#L32). If you have made a release and want to make sure it's deployed on staging and not overwritten by new commits on master, you can create a branch called `staging` which will keep the Action from redeploying new master commits.
 
-### Tagging
+### Deployment
 
-The release can be tagged once you've checked everything and you are sure the release will be a success. Before you do this replace the checkboxes in the changelog by a regular list. Checkout the release branch and run `git tag -a v<version>` or use https://gitlab.science.ru.nl/thalia/concrexit/-/tags/new.
-
-After tagging you have to wait for the docker production build to succeed, when it is done it can be deployed by someone with server access.
+To deploy the release you just made to the production server, wait for the Docker container to be done building, and then you can run the Ansible Playbook from #server with the new version number. Make sure to update any environment variables that are now used in the new version!
