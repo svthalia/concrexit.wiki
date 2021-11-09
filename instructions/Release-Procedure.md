@@ -27,9 +27,7 @@ The latest master is always deployed to staging.thalia.nu [by GitHub Actions](ht
 ### Deployment
 
 ---
-**NOTE**
-
-For release v40: https://github.com/svthalia/concrexit/commit/719b75e88081437a137ffe21d48d0de6cef9d474 should be included in release v40. This means that the OIDC_RSA_PRIVATE_KEY environment variable should be encoded in base64 in the vault.yml for this deployment
+> **NOTE**: For release v40: https://github.com/svthalia/concrexit/commit/719b75e88081437a137ffe21d48d0de6cef9d474 should be included in release v40. This means that the OIDC_RSA_PRIVATE_KEY environment variable should be encoded in base64 in the vault.yml for this deployment
 
 This note can be deleted after the v40 release.
 
