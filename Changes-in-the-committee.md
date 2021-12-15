@@ -13,6 +13,7 @@ Normally, people first join for a couple of weeks to test things out. They are i
 * If applicable: add them to Apple TestFlight
 * If applicable: give them server access
 * Maybe after some weeks: assign them an app to become code owner of and update the `CODEOWNERS.md` file
+* Mercator access via Simone Meeuwsen
 
 ### Members leaving the committee
 * Update the CODEOWNERS file, make sure that code ownership is transferred to a new member
@@ -23,6 +24,7 @@ Normally, people first join for a couple of weeks to test things out. They are i
 * If applicable: remove them from sentry
 * If applicable: remove them from the apple developer team
 * If applicable: remove their server access
+* Mercator access via Simone Meeuwsen
 
 ### People becoming 'chief of something'
 * Make them superuser on production system
