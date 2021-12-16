@@ -1,8 +1,14 @@
 When people join or leave the Technicie, some things need to be done. This page provides a short checklist to see what should be done in such cases
 
+### People that are interested
+
+Normally, people first join for a couple of weeks to test things out and see if they actually like to stay. During this time, they will be assigned a _mentor_ who will help them get started and who will make sure they are actually invited every week to eat together, etc. If they decide to actually join (often after a couple of weeks, but sometimes also already after week 1, just discuss this), they will actually be added to the committee.
+
+- Give them temporary access to the concrexit repo
+- Work on the shoe size issue
+
 
 ### New members joining the committee
-Normally, people first join for a couple of weeks to test things out. They are invited by the committee chair every week until they decide to join the Technicie 'for real'
 
 * Add them to the the committee on thalia.nu (or ask the commissioner of internal affairs to do so) 
 * Add them to the Slack
