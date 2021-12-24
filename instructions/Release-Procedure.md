@@ -26,4 +26,4 @@ The latest master is always deployed to staging.thalia.nu [by GitHub Actions](ht
 
 ### Deployment
 
-To deploy the release you just made to the production server, wait for the Docker container to be done building, and then you can run the Ansible Playbook from #server with the new version number. Make sure to update any environment variables that are now used in the new version!
+See https://github.com/svthalia/concrexit/blob/master/infra/README.md
