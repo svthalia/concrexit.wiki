@@ -44,14 +44,14 @@ Test all the pull requests that have been made since the last release. Having a 
 
 ### Create a release branch
 
-Create a branch with the name `release/<major_version>` (e.g. `release/40`, not `release/v40`), this will be the branch that selects features for the new release and possible point releases. Base the branch of off master or cherry pick commits to this branch. On this branch you will create the release tag (`git tag v<version>`, e.g. `git tag v40.1`, and run `git push origin v40.1` to publish).
+Create a branch with the name `release/<major_version>` (e.g. `release/40`, not `release/v40`), this will be the branch that selects features for the new release and possible point releases. Base the branch of off master or cherry pick commits to this branch. On this branch you will create the release tag in the next step.
 
 Add a commit to this branch which sets the version number in `pyproject.toml`.
 
 
 ### Releasing on GitHub
 
-Go to the [releases](https://github.com/svthalia/concrexit/releases) page and edit the latest draft made by [release drafter](https://github.com/svthalia/concrexit/blob/master/.github/workflows/release-drafter.yaml). The tag will already be correct if you're releasing a major version. Set the target branch to the `release/version` branch you just created. Edit the text if necessary and publish the release.
+Go to the [releases](https://github.com/svthalia/concrexit/releases) page and edit the latest draft made by [release drafter](https://github.com/svthalia/concrexit/blob/master/.github/workflows/release-drafter.yaml). The tag will already be correct if you're releasing a major version, you can let GitHub create this tag. Set the target branch to the `release/<major_version>` branch you just created. Edit the text if necessary and publish the release.
 
 The [Store terraform plan](https://github.com/svthalia/concrexit/actions/workflows/release-terraform-plan.yaml) will now start running.
 
