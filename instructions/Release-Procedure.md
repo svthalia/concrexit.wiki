@@ -44,7 +44,7 @@ Test all the pull requests that have been made since the last release. Having a 
 
 ### Create a release branch
 
-Create a branch with the name `release/<major_version>` (e.g. `release/40.1`, not `release/v40.1`), this will be the branch that selects features for the new release and possible point releases. Base the branch of off master or cherry pick commits to this branch. On this branch you will create the release tag (`git tag v<version>`, e.g. `git tag v40.1`).
+Create a branch with the name `release/<major_version>` (e.g. `release/40.1`, not `release/v40.1`), this will be the branch that selects features for the new release and possible point releases. Base the branch of off master or cherry pick commits to this branch. On this branch you will create the release tag (`git tag v<version>`, e.g. `git tag v40.1`, and run `git push origin v40.1` to publish).
 
 Add a commit to this branch which sets the version number in `pyproject.toml`.
 
