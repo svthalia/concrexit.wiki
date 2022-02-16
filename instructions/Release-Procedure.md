@@ -6,13 +6,13 @@ We start by creating a [project board](https://github.com/svthalia/concrexit/pro
 
 It's actually best to do this after the last release. Now that you have a project board, you can start adding issues and merge requests to it. Add the appropriate tags (especially ~feature, ~bug and ~"technical change") to the merge requests so that you can easily generate a changelog later.
 
-### Update the version number
-
-In the pyproject.toml file you should update the version number to the new version and commit it.
-
 ### Creating a release branch
 
 After all merge requests are merged into the `master` branch you can create a new branch. Name it `release/<version>` and push it to the server.
+
+### Update the version number
+
+In the pyproject.toml file you should update the version number to the new version and commit it to the release branch only. The master branch version stays on `develop`.
 
 ### Create a git tag
 
