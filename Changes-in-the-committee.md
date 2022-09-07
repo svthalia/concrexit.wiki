@@ -18,12 +18,10 @@ Normally, people first join for a couple of weeks to test things out and see if 
 * If applicable: add them to the apple developer team
 * If applicable: add them to Apple TestFlight
 * If applicable: give them server access
-* Maybe after some weeks: assign them an app to become code owner of and update the `CODEOWNERS.md` file
 * Mercator access via Simone Meeuwsen
 * Committee clothing (best done in batches)
 
 ### Members leaving the committee
-* Update the CODEOWNERS file, make sure that code ownership is transferred to a new member
 * Settle the WieBetaaltWat (for them at least)
 * End the committee membership on the website
 * Remove them from the Slack
