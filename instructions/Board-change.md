@@ -2,11 +2,12 @@ Every year when the board changes a couple of things need to be modified. These 
 
 1. [Change the old board](#changing-the-old-board)
     - Change the mailing list
-3. [Create a new board](#creating-the-new-board)
+2. [Create a new board](#creating-the-new-board)
     - Set mailing list
     - Add members
-5. [Change the 'bestuur'/'board' mailing list](#changing-the-bestuurboard-mailing-list)
-6. [Change the board permissions](#change-the-board-permissions)
+3. [Change the 'bestuur'/'board' mailing list](#changing-the-bestuurboard-mailing-list)
+4. [Change the board permissions](#change-the-board-permissions)
+5. [Transfer Apple Developer account ownership](https://developer.apple.com/support/account-holder-transfer/).
 
 ## Changing the old board
 
