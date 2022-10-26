@@ -20,10 +20,6 @@ There are three apps that form the foundation:
 - `activemembers`
   Holds the code to manage boards, committees and their permissions.
 
-## Internationalisation
-
-Concrexit was multilingual. To make sure that we keep the possibility to translate things we still like to add the translation using [Django's default tools](https://docs.djangoproject.com/en/dev/topics/i18n/) for most of the internationalisation.
-
 ## Issues
 
 To manage our work we're using GitHub's built-in issues system and some templates. This list contains the bugs, new features and changes that we are planning on doing some time. We can use tags to differentiate types of issues, some may have a higher priority than others for example. You can find our current issue list [here](https://github.com/thaliawww/concrexit/issues).
