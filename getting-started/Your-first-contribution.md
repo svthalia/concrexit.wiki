@@ -34,18 +34,18 @@ Working on your own issue basically goes like this:
 
 ## Releases
 
-Once in a while (at the time of writing: roughly each month) we deploy a new version of concrexit. This is most likely coordinated by the committee's chair. He or she collects all issues that should be included in the release, creates a release branch and tag, writes release notes and makes an announcement. Nothing you should worry about yet :)
+Once in a while (at the time of writing: roughly each month) we deploy a new version of concrexit. This is most likely coordinated by the committee's chair. They collect all issues that should be included in the release, create a release branch and tag, write release notes and make an announcement. Nothing you should worry about yet :)
 
 # Setting up your environment
 
 Before you can dive into the project you need to setup your development environment.
 We're assuming that you have installed Git and a version of Python. Which version you need depends on when you're reading this. Just check the 'Getting started' section in the [README](https://github.com/thaliawww/concrexit/tree/master#getting-started) for more details.
 
-Once you have cloned the repository and installed all requirements you can open the project. At the time of writing there is an awesome [JetBrains discount for students](https://www.jetbrains.com/student/) that offers their products, including PyCharm, for free. But Sublime Text, VS Code or Atom would do too. And if you're not really into IDE's you could just use VIM :shrug:.
+Once you have cloned the repository and installed all requirements you can open the project. At the time of writing there is an awesome [JetBrains discount for students](https://www.jetbrains.com/student/) that offers their products, including PyCharm, for free. But VS Code or Sublime Text would do too. And if you're not really into IDEs you could just use VIM :shrug:.
 
 # Your first issue
 
-Now that you have the environment ready you can start working on your first issue:
+Now that you have the environment ready, you can start working on your first issue:
 
 ---
 
