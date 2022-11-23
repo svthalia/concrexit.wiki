@@ -1,4 +1,4 @@
-Find the [`Profile` model](https://github.com/thaliawww/concrexit/blob/master/website/members/models.py) (it lives in `concrexit/website/members/models.py`) and add an `IntegerField`. It should closely resemble this piece of code:
+Find the [`Profile` model](https://github.com/thaliawww/concrexit/blob/master/website/members/models/profile.py) (it lives in `concrexit/website/members/models`) and add an `IntegerField`. It should closely resemble this piece of code:
 
 ```
 .......
