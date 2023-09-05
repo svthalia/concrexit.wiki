@@ -8,6 +8,7 @@ Every year when the board changes a couple of things need to be modified. These 
 3. [Change the 'bestuur'/'board' mailing list](#changing-the-bestuurboard-mailing-list)
 4. [Change the board permissions](#change-the-board-permissions)
 5. [Transfer Apple Developer account ownership](https://developer.apple.com/support/account-holder-transfer/).
+6. [Update mailinglists](#update-mailinglists)
 
 ## Changing the old board
 
@@ -42,3 +43,10 @@ Every year when the board changes a couple of things need to be modified. These 
 2. Add the 'Board permissions' group to the 'Chosen groups'.
 3. Open the administration panel and open all users of the old board.
 4. Remove the 'Board permissions' group from the 'Chosen groups'.
+
+
+## Update mailinglists
+
+1. Change mailinglists on the website. Set new member/address on the board function mailinglists, and clean up anything that looks wrong.
+2. For each moderated mailinglist, change the managers (on admin.google.com). For most of them, the previous secretary has to be removed or turned into a normal member, and the new secretary has to be made manager.
+3. It's also a good idea to check access to all shared drives.
