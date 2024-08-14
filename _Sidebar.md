@@ -9,7 +9,6 @@
 # Instructions
 
 - [Board change](board-change)
-- [Release procedure](release-procedure)
 
 # Documentation
 - [Docker Images](Concrexit-Docker-Images)
